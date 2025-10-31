@@ -1,0 +1,86 @@
+Versión 1.1 (9/10/2025-26/10/2025): Added season 2 with this structure: 
+<hr>
+<li id="T2E18">(title)</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="" controls width="640" height="360"></video>
+</div>
+<hr>
+
+changed css and js:
+css.css:
+body {
+    background-color: #808080;
+     min-height: 100%;
+  overflow-y: auto; 
+}
+
+
+.video-container {
+  position: relative;
+  width: 640px;
+  height: 480px;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  display: none; 
+}
+
+.loader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 1.2em;
+  font-family: sans-serif;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.video-container {
+  padding: 10px;
+  background: #222;          
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  display: inline-block;
+}
+
+.video-container iframe {
+  border-radius: 10px;
+  border: none;              
+  display: block;
+}
+
+.video-container video {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+
+video:-webkit-full-screen {
+  object-fit: contain !important;
+}
+
+video:-moz-full-screen {
+  object-fit: contain !important;
+}
+
+video:-ms-fullscreen {
+  object-fit: contain !important;
+}
+
+video:fullscreen {
+  object-fit: contain !important;
+}
+
+script: 
+const videoContainers = document.querySelectorAll('.video-container');
+
+uppgraded index and the bad quality videos, added the custom cursor and the front. Added a pattern on the background.

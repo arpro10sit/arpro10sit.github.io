@@ -1,0 +1,442 @@
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Matters</title>
+<link rel="stylesheet" href="css.css">
+    <style>
+       h1{
+            color: white;
+        }
+        p{
+            color: whitesmoke;
+        }
+        h2{
+            color: white;
+        }
+        li{
+            color: white;
+        }
+        a{
+            color: white;
+        }
+        button {
+            background-color: #494949; 
+            border: none;
+            color: white;
+            padding: 10px 10px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 4px;
+            cursor: pointer;
+            border-radius: 40px;
+        }
+        /* Estilos iniciales para lazy loading */
+        .lazy-media {
+            /* Solo se aplica a iframes ahora */
+            display: none;
+        }
+        .video-container .loader {
+            /* El loader de los videos se gestionará por separado */
+            display: none; 
+        }
+    </style>
+    <link rel="icon" type="image/png" href="icon.jpg">
+    <link rel="apple-touch-icon" href="icon.jpg">
+</head>
+    <body>
+        
+        <h1><span class="title">Cosas de Casa/Family Matters</span></h1>    <button id="toggleAnimationBtn">Optimización de la web</button>
+        <span class="texts"><a href="https://www.youtube.com/@CosasDeCasaCastellano">Visit almost all the episodes on spanish on my youtube channel!</a></span>
+    
+        <hr>
+        <p style="font-size: 20px;"><span class="texts">Web created with love by Family Matters</span></p>
+        <span class="textsmall"><p>Estoy buscando un servicio confiable para almacenar videos y poder mostrarlos en esta web. Si conoces alguno, ¡agradecería mucho tu sugerencia!</p>
+        <p>I am looking for a reliable service to host videos and embed them on this website. If you know any, I would greatly appreciate your suggestion!</p></span>
+        <span class="texts"><p style="font-size: 20px;">contact@urkelwaldo.site</p></span>
+        <span class="size10px"><p>(And for any error on the web)</p></span>
+        <hr>
+       <h2 id="indice"><span class="smalltitle">Indice/index:</span></h2>
+        <h2><span class="texts">Cosas de casa en castellano:</span></h2>
+        <ul>
+            <li>
+    <button class="toggle-btn" onclick="toggleEpisodes('T1List', this)">
+  <span class="texts">Temporada 1 </span><span class="arrow">→</span>
+</button>
+    <ul id="T1List">
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E1'); return false;">1x01: La llegada</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E2'); return false;">1x02: Dos fuentes de ingresos</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E3'); return false;">1x03: La historia</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E4'); return false;">1x04: La primera cita de Raquel</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E5'); return false;">1x05: Plan de incentivos</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E6'); return false;">1x06: Lección de baloncesto</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E7'); return false;">1x07: Un coche de museo</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E8'); return false;">1x08: El chapucero</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E9'); return false;">1x09: Vigilancia</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E10'); return false;">1x10: Arresto fatal</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E11'); return false;">1x11: El edredón</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E12'); return false;">1x12: La primera cita</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E13'); return false;">1x13: El mejor amigo del hombre</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E14'); return false;">1x14: Los pasteleros</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E15'); return false;">1x15: La reunión</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E16'); return false;">1x16: La fiesta</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E17'); return false;">1x17: El trato</a></li>
+      <li class="textsmall"><a href="#" onclick="goToEpisode('T1E18'); return false;">1x18: Servicio de canguro</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T1E19'); return false;">1x19: La pelea</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T1E20'); return false;">1x20: El candidato</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T1E21'); return false;">1x21: El campeonato de bolos</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T1E22'); return false;">1x22: El videoclip</a></li>
+    </ul>
+  </li>
+          <li>
+    <button class="toggle-btn" onclick="toggleEpisodes('T2List', this)">
+  <span class="texts">Temporada 2</span><span class="arrow">→</span>
+</button>
+    <ul id="T2List">
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E1'); return false;">2x01: El rincón de Raquel</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E2'); return false;">2x02: Entre dos amores</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E3'); return false;">2x03: Prácticas de matrimonio</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E4'); return false;">2x04: El fantasmón</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E5'); return false;">2x05: El carnet de conducir</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E6'); return false;">2x06: Canción triste de Steve</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E7'); return false;">2x07: Una tarde de Halloween de perros</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E8'); return false;">2x08: La prima de Urkel</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E9'); return false;">2x09: Dedicado a mi amor</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E10'); return false;">2x10: Proyecto científico</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E11'); return false;">2x11: Rocky Urkel</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E12'); return false;">2x12: Eddie y el color del dinero</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E13'); return false;">2x13: Una feliz Navidad</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E14'); return false;">2x14: Estación polar Winslow</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E15'); return false;">2x15: Hijo mío</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E16'); return false;">2x16: Haz lo correcto</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E17'); return false;">2x17: Un problema de altura</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E18'); return false;">2x18: Urkel, el alma de la fiesta</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E19'); return false;">2x19: Hecho por mí</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E20'); return false;">2x20: Lucha por lo que crees</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E21'); return false;">2x21: Atribuyéndose el mérito</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E22'); return false;">2x22: Hallando las palabras</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E23'); return false;">2x23: Escapando del teniente</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E24'); return false;">2x24: El bueno, el malo y Urkel</a></li>
+    <li class="textsmall"><a href="#" onclick="goToEpisode('T2E25'); return false;">2x25: Debí haber hecho algo</a></li>
+    </ul>
+  </li>
+</ul>
+<hr>
+     
+   <h2 id="T1"><span class="texts">Temporada 1 en castellano:</span></h2>
+      
+      <ul>
+        <hr>
+<li id="T1E1" class="textsmall">1x01: La llegada</li> 
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1vjf3mJhogw5YDJi8cpjE_HuX0g2sRyx8/preview" width="640" height="480" allow="autoplay" allowfullscreen>loading, please wait.</iframe></div>
+<hr>
+<li id="T1E2">1x02: Dos fuentes de ingresos</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1wx4yxRVJkOf8R1GBN8u-dXSzPq2SigWU/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E3">1x03: La historia</li>    
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1Re3SHyDbFZIVFiMpFoIfcSm1mXl-ZaPa/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E4">1x04: La primera cita de Raquel</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1C0rw17Qz9WCEtDbwh6CHbx3GWEtpv_z3/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E5">1x05: Plan de incentivos</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/15ShIYx1vFPBf2sF6mHzb_iGVaDipNaas/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E6">1x06: Lección de baloncesto</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1rrOTQLX4tAB72Yt_ahXONCVyciyDKdgT/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E7">1x07: Un coche de museo</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1Ct0Aa1JYSzIhZ58HwMcBilL5kOBsDf4V/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E8">1x08: El chapucero</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1FNBl9pWmC8wilV4T09kQIPle7IZzQJgj/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E9">1x09: Vigilancia</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1YGNU_xmNR6H_Qvi7NTjZC4K0cNK489J8/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E10">1x10: Arresto fatal</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1o7-KVl396z-YQ2yIkcB2z-GPPKUKrAwo/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E11">1x11: El edredón</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/170emOF7Qi-i_f3DUQnhYJ5dty_AezYZ8/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E12">1x12: La primera cita</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1De6MbWWc_jGkHbZdbKEObVIy7OEsOUHc/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E13">1x13: El mejor amigo del hombre</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/11y9PA6n_xU3il25uvwzr4ohvdZf8uKFH/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E14">1x14: Los pasteleros</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/18qppRqu5MkiO5ijEsesqNTgnu2QHd1mx/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E15">1x15: La reunión</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/14r0BzkJI5EESmro0_AWx_Jn3Bv0RraZQ/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E16">1x16: La fiesta</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1IjHBisS9U7eTQ0RTb9ljrVuzQslkdDaD/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E17">1x17: El trato</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/14REWVYmlpwbbwxaLqEsp4RFMPkKMmqvy/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E18">1x18: Servicio de canguro</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1uUI64of06qq66vdLEdX4bedq1tB5qZOW/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E19">1x19: La pelea</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1WfmX3L3mtlSK9soU2nVvZLal8DhNYit9/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E20">1x20: El candidato</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1fdTGj0NYDaZ-su998zJg119kntz9_f4Y/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E21">1x21: El campeonato de bolos</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/1hYD392Aup-Q8rzndbEVLPWYy6RVAZoKB/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+<hr>
+<li id="T1E22">1x22: El videoclip</li>
+<div class="video-container"><div class="loader">loading...</div><iframe class="lazy-media" data-src="https://drive.google.com/file/d/160PLty9G6wgTvYMDIRhrvCc3p300j-kt/preview" width="640" height="480" allow="autoplay" allowfullscreen></iframe></div>
+</span>
+      </ul>   
+<hr>  
+
+        <h2 id="T2"><span class="texts">Temporada 2 en castellano:</span></h2> 
+        <ul>
+ <hr>
+<span class="textsmall"><li id="T2E1">2x01: El rincón de Raquel</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/9ohhqi.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E2">2x02: Entre dos amores</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/b92xzu.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E3">2x03: Prácticas de matrimonio</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/bdj60r.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E4">2x04: El fantasmón</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/r9ygrv.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E5">2x05: El carnet de conducir</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/f515yj.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E6">2x06: Cancion triste de steve</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/awet5v.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E7">2x07: Una tarde de Halloween de perros</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/yzz4v1.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E8">2x08: La prima de Urkel</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/sy0wq7.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E9">2x09: Dedicado a mi amor</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/3n1qj8.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E10">2x10: Proyecto cientifico</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/uxj33s.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E11">2x11: Rocky Urkel</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/0gl4oe.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E12">2x12: Eddie y el color del dinero</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/4rf1az.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E13">2x13: Tengas una feliz navidad</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/aoibok.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E14">2x14: Estacion polar Winslow</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/zkkjmi.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>    
+<li id="T2E15">2x15: Hijo mio</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/8oed5i.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>   
+<li id="T2E16">2x16: Haz lo correcto</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/wtv8s3.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E17">2x17: Un problema de altura</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/tm3lyk.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E18">2x18: Urkel, el alma de la fiesta</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/fhd6y5.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E19">2x19: Hecho por mi</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/vpdo6l.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E20">2x20: Lucha por lo que crees</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/5ua9iy.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E21">2x21: Atribuyendose el mérito</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/7z1kgp.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E22">2x22: Hallando las palabras</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/q24gpc.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E23">2x23: Escapando del teniente</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/hl4fj4.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E24">2x24: El bueno, el malo y Urkel</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/knd6eg.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+<li id="T2E25">2x25: Debí haber hecho algo</li>
+<div class="video-container"><div class="loader">loading...</div>
+    <video src="https://files.catbox.moe/6kqaye.mp4" controls width="640" height="360" preload="metadata"></video>
+    <button class="boton">▶</button>
+</div>
+<hr>
+
+
+</span>
+</ul>
+    <script src="loading.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const lazyMedia = document.querySelectorAll('.lazy-media');
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const media = entry.target; // El iframe o video
+            const container = media.closest('.video-container');
+            const loader = container ? container.querySelector('.loader') : null;
+
+            const src = media.getAttribute('data-src');
+            
+            if (src) {
+              media.setAttribute('src', src);
+              media.removeAttribute('data-src');
+
+              // Función para mostrar el medio y ocultar el loader
+              const showMedia = () => {
+                media.style.display = 'block';
+                if (loader) loader.style.display = 'none';
+              };
+
+              // Usamos el evento correcto para cada tipo de elemento
+              if (media.tagName === 'IFRAME') {
+                // Para iframes, 'load' es el correcto
+                media.addEventListener('load', showMedia, { once: true });
+              }
+            }
+            
+            observer.unobserve(media);
+          }
+        });
+      }, { rootMargin: "200px" }); // Empieza a cargar 200px antes de que sea visible
+
+      lazyMedia.forEach(media => observer.observe(media));
+    });
+    </script>
+    <script>
+function volverAlIndice() {
+  const indice = document.getElementById('indice');
+  if(indice) {
+    indice.scrollIntoView({behavior: "smooth"});
+  }
+}
+</script>
+<div id="retroCursor"></div>
+
+<script>
+const cursor = document.getElementById('retroCursor');
+
+document.addEventListener('mousemove', e => {
+  cursor.style.left = e.pageX + 'px';
+  cursor.style.top = e.pageY + 'px';
+});
+</script>
+    <p><span class="size15px">version 1.1 (9/10/2025-26/10/2025)</span></p>
+    <p><span class="size10px"> All rights to the content featured on this website belong to Warner Bros. Pictures. This website is an unofficial preservation effort of the TV series Family Matters (Cosas de Casa), created to provide access to the series as it is currently unavailable through any official channels. My website isn't for commercial purposes and does not generate any profit.
+
+My web does not host any videos directly, it only embeds content from external sources. If requested by Warner Bros or any rights holder, I am more than willing to remove specific video links from this website. However, the website itself is intended solely for preservation and doesn't aim to infringe upon the copyright holder’s rights.</span></p>
+   <hr>
+<button onclick="volverAlIndice()" id="btnVolverArriba">⬆ Volver al Índice</button>
+
+<script>
+// 1. Seleccionamos los elementos que necesitamos
+const toggleBtn = document.getElementById('toggleAnimationBtn');
+const bodyElement = document.body;
+
+// 2. Añadimos un "escuchador" para el evento 'click' en el botón
+toggleBtn.addEventListener('click', function() {
+  // 3. Usamos classList.toggle para añadir/quitar la clase 'no-animation'
+  bodyElement.classList.toggle('no-animation');
+
+  // 4. Cambiamos el texto del botón según si la animación está activa o no
+  if (bodyElement.classList.contains('no-animation')) {
+    toggleBtn.textContent = 'Optimizacion activada';
+  } else {
+    toggleBtn.textContent = 'Optimizacion desactivada';
+  }
+});
+</script>
+
+</body>
+</html>
